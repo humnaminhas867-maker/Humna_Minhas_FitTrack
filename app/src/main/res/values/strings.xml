@@ -115,7 +115,7 @@
     <string name="about_title">About FitTrack</string>
     <string name="about_message">Version: %1$s\nDeveloper: %2$s</string>
     <string name="version_name">1.0</string>
-    <string name="developer_name">Your Name Here</string>
+    <string name="developer_name">Humna Minhas</string>
     <string name="default_user">Friend</string>
 
     <!-- Notification -->
