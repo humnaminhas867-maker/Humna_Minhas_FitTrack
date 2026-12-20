@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_tips">Tips</string>
+    <string name="nav_about">About</string>
+
+    <!-- Options menu -->
+    <string name="menu_reset">Reset</string>
+    <string name="menu_water">Water Reminder</string>
+    <string name="menu_about">About</string>
+
+    <!-- Calculator screen -->
+    <string name="calc_heading">BMI Calculator</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_age">Age (5 - 100)</string>
+    <string name="hint_height">Height in cm (50 - 250)</string>
+    <string name="hint_weight">Weight in kg (10 - 300)</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="label_activity">Activity level</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_empty">Please enter your name</string>
+    <string name="error_age">Age must be between 5 and 100</string>
+    <string name="error_height">Height must be between 50 and 250 cm</string>
+    <string name="error_weight">Weight must be between 10 and 300 kg</string>
+    <string name="error_gender">Please select your gender</string>
+
+    <string-array name="activity_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="category_names">
+        <item>Underweight</item>
+        <item>Normal</item>
+        <item>Overweight</item>
+        <item>Obese</item>
+    </string-array>
+
+    <!-- Result screen -->
+    <string name="title_result">Your Result</string>
+    <string name="result_name">Name: %1$s</string>
+    <string name="result_bmi">%1$.1f</string>
+    <string name="result_category">Category: %1$s</string>
+    <string name="result_range">Healthy weight range: %1$.1f - %2$.1f kg</string>
+    <string name="result_water">Daily water intake: %1$.2f litres</string>
+    <string name="btn_tips">Health Tips</string>
+    <string name="btn_share">Share Result</string>
+    <string name="btn_recalculate">Recalculate</string>
+    <string name="btn_water_reminder">Water Reminder</string>
+    <string name="share_text">My BMI is %1$.1f (%2$s) - via FitTrack</string>
+    <string name="share_title">Share result via</string>
+
+    <!-- Tips screen -->
+    <string name="tips_none">Calculate your BMI first to see tips for your category.</string>
+    <string name="tips_title">Tips for: %1$s</string>
+
+    <string-array name="tips_underweight">
+        <item>Eat small meals more often, five or six times a day.</item>
+        <item>Add healthy calories such as nuts, milk, bananas and dates.</item>
+        <item>Include protein (eggs, lentils, chicken) in every meal.</item>
+        <item>Do light strength exercises to build muscle.</item>
+        <item>Sleep 7 to 8 hours every night.</item>
+    </string-array>
+
+    <string-array name="tips_normal">
+        <item>Keep eating a balanced diet with fruits and vegetables.</item>
+        <item>Walk or exercise for at least 30 minutes most days.</item>
+        <item>Drink enough water through the day.</item>
+        <item>Limit sugary drinks and fried food.</item>
+        <item>Keep a regular sleep routine.</item>
+    </string-array>
+
+    <string-array name="tips_overweight">
+        <item>Walk briskly for 30 to 45 minutes every day.</item>
+        <item>Reduce sugary drinks, sweets and fried snacks.</item>
+        <item>Eat smaller portions and chew slowly.</item>
+        <item>Choose fruit, salad and whole grains.</item>
+        <item>Avoid late-night eating.</item>
+    </string-array>
+
+    <string-array name="tips_obese">
+        <item>Talk to a doctor or dietitian for a safe plan.</item>
+        <item>Start with gentle exercise like walking and increase slowly.</item>
+        <item>Cut down strongly on sugar, soft drinks and fast food.</item>
+        <item>Drink water before meals and eat slowly.</item>
+        <item>Track your weight once a week, not every day.</item>
+    </string-array>
+
+    <!-- About screen -->
+    <string name="about_heading">About FitTrack</string>
+    <string name="about_purpose">FitTrack helps students and staff calculate their Body Mass Index (BMI), understand the result, and get daily water intake and health tips.</string>
+    <string name="about_disclaimer">Disclaimer: This app is not a medical diagnosis. Please consult a doctor for medical advice.</string>
+    <string name="btn_who">WHO BMI Page</string>
+    <string name="btn_call_1122">Emergency: Call 1122</string>
+    <string name="who_url">https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index</string>
+    <string name="emergency_uri">tel:1122</string>
+    <string name="error_no_app">No app found to handle this action</string>
+
+    <!-- Dialogs and messages -->
+    <string name="dialog_reset_title">Reset form?</string>
+    <string name="dialog_reset_message">All entered values will be cleared.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="form_cleared">Form cleared</string>
+    <string name="about_title">About FitTrack</string>
+    <string name="about_message">Version: %1$s\nDeveloper: %2$s</string>
+    <string name="version_name">1.0</string>
+    <string name="developer_name">Your Name Here</string>
+    <string name="default_user">Friend</string>
+
+    <!-- Notification -->
+    <string name="channel_name">Water Reminders</string>
+    <string name="channel_description">Reminders to drink water</string>
+    <string name="water_title">Water Reminder</string>
+    <string name="water_text">Time to drink a glass of water, %1$s!</string>
+    <string name="permission_denied">Notification permission denied. Reminders will not be shown.</string>
+</resources>
