@@ -16,11 +16,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
-/**
- * Tab 1: the form. Validates input, calculates BMI and opens ResultActivity.
- * Note: EditText, RadioGroup and Spinner have ids, so Android restores their
- * values automatically when the screen is rotated.
- */
+
 public class CalculatorFragment extends Fragment {
 
     private EditText etName, etAge, etHeight, etWeight;
