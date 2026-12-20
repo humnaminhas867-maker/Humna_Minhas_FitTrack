@@ -3,7 +3,6 @@
 A simple Android app that calculates BMI, shows a colour-coded category, healthy weight range, daily water intake and health tips.
 
 **Name:** Humna Minhas
-**Roll No:** 113-BSCS/24-351
 **Section:** BSCS (5th Sem)
 **Chosen project:** P4 - FitTrack
 **Course:** Mobile Application Development (CDE-315), Mid-Term Lab Practical
